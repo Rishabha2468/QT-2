@@ -1,0 +1,11 @@
+study,link,stays,deaths_hospice_removed,discharge_coding,split_by_patient,oversampling,best_auc,checked_by_author
+Goudjerkan & Jayabalan 2019,https://researchonline.ljmu.ac.uk/id/eprint/11685/,first per patient,yes,not described,one stay each,"SMOTE, timing not stated","0.95 mean, 0.96 best; logistic 0.622",
+Shang et al. 2021,https://pmc.ncbi.nlm.nih.gov/articles/PMC8323261/,"not stated (100,244)",not stated,not described,not stated,training data only; under- and over-sampling,0.661,
+Liu et al. 2024,https://doi.org/10.21037/jmai-24-70,"unclear: duplicates removed by patient, but 96,446 stays used",not stated,"fewer categories, mapping not given","yes, in cross-validation",training folds only,0.64 (table); figure says 0.66,
+Albahli 2025,https://doi.org/10.32604/cmes.2025.058821,not stated,not stated,label-encoded numbers,not stated,"yes, timing not stated",0.96,logistic regression 0.60 on same data
+Emi-Johnson & Nkrumah 2025,https://doi.org/10.7759/cureus.82437,not stated,yes,not described,not stated,"none, class weights",0.667,
+Boatemaa et al. 2026,https://doi.org/10.21203/rs.3.rs-10560805/v1,"all (99,340)",yes,rare codes merged,no,"before split at first, then corrected",0.957 then 0.661 (cross-validation); 0.675 test,
+Gupta & Choudhary 2026,https://pdfs.semanticscholar.org/63ff/1431054d41e84663cb257c61a5ae5ecafc51.pdf,not stated,not stated,not described,not stated,training data only,0.608,
+Patro et al. 2026,https://arxiv.org/abs/2611.25236,"all (101,766)",not stated,not described,yes,"none, class weights",0.648,
+Salim & Ibrahim 2026,https://doi.org/10.3390/healthcare14091185,"all (101,766)","no, deaths kept as a category","home, transfer, expired, other",no,"none, class weights",0.665,
+Sanchez et al. 2026,https://arxiv.org/abs/2603.20556,not stated,not stated,not fully described,not stated,"none, class weights",0.72,

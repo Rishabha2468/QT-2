@@ -1,0 +1,13 @@
+unit,predictors,columns,model,auc
+first,three,19,logistic,0.628199916641496
+first,three,19,boosting,0.6298230970893784
+first,standard,61,logistic,0.6423991326259676
+first,standard,61,boosting,0.6503291504468636
+first,rich,159,logistic,0.6459096735902881
+first,rich,159,boosting,0.6578911297574999
+all,three,19,logistic,0.6502309136041535
+all,three,19,boosting,0.6531686579930036
+all,standard,61,logistic,0.6597407601594047
+all,standard,61,boosting,0.6687356674364867
+all,rich,159,logistic,0.6621384213378292
+all,rich,159,boosting,0.6734817542156669
